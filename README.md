@@ -1,23 +1,24 @@
-# Pet Paws · Мобильное приложение
+# Pet Paws
 
-[ТЗ и план разработки](../../docs/README.md) · [Журнал проверок](../../docs/05-progress.md)
+Мобильное приложение для iOS и Android с котёнком в стиле Soft 3D. Сцена на домашнем экране меняется по местному времени. Владелец выбирает окрас и часы сна. Первая версия рассчитана на автономную работу.
 
-Из каталога `apps/mobile` установи зависимости командой `npm ci`.
-Для локальной сборки используй `npx expo run:ios` или `npx expo run:android`.
-После установки сборки на устройство запускай Metro через `npm start`.
-Для проверки системных виджетов потребуется нативная сборка с расширением.
+![Кадры Pet Paws в двух размерах и четырёх вариантах освещения](docs/assets/m2/overview.jpg)
 
-## Проверки
+## Разработка
+
+Исходники приложения, конфигурация Expo и lockfile находятся в [apps/mobile](apps/mobile). Команды выполняются из каталога приложения.
 
 ```sh
-npm run lint
-npm run typecheck
-npm run format:check
-npm test
-npx expo install --check
-npx expo-doctor
+cd apps/mobile
+npm ci
+npx expo run:ios
 ```
 
-Экраны используют NativeWind через `className`. В `src/app` находятся только маршруты Expo Router.
-Идентификаторы для локальной разработки нужно согласовать перед регистрацией в магазинах.
-# pet-paws
+Для Android используй `npx expo run:android`. Системные виджеты требуют нативной сборки. Изменения нативной части хранятся в [native](apps/mobile/native) и [plugins](apps/mobile/plugins). Expo генерирует папки iOS и Android локально.
+
+## Документация
+
+- [Техническое задание и план MVP](docs/README.md)
+- [Запуск и проверка приложения](apps/mobile/README.md)
+- [Графика и пересборка кадров](docs/07-artwork.md)
+- [Журнал реализации и открытые проверки](docs/05-progress.md)

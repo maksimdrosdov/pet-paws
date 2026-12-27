@@ -1,0 +1,56 @@
+# Dependencies, caches and local builds
+node_modules/
+.cache/
+.eslintcache
+.turbo/
+.npm/
+dist/
+coverage/
+*.tsbuildinfo
+*.log
+*.orig.*
+
+# Native build artifacts
+.gradle/
+.kotlin/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.apk
+*.aab
+*.ipa
+*.xcarchive/
+*.dSYM/
+
+# Local settings, signing and service credentials
+.env
+.env.*
+!.env.example
+!.env.*.example
+.envrc
+.npmrc
+*.jks
+*.keystore
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+*.provisionprofile
+credentials.json
+google-services.json
+GoogleService-Info.plist
+service-account*.json
+*.service-account.json
+local.properties
+.supabase/
+supabase/.temp/
+supabase/.branches/
+
+# Workstation files
+.DS_Store
+.idea/
+.vscode/
+.history/
+*.swp
+*~

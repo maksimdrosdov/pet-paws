@@ -1,0 +1,13 @@
+# Prettier also reads this file when invoked from apps/mobile.
+.expo/
+.expo-shared/
+.metro-health-check*
+expo-env.d.ts
+dist/
+web-build/
+coverage/
+/artwork/preview/
+
+# Expo generates these from app.json, plugins/ and native/.
+/ios/
+/android/

@@ -1,0 +1,44 @@
+{
+  "expo": {
+    "name": "Pet Paws",
+    "slug": "pet-paws",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "petpaws",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "local.petpaws.mobile"
+    },
+    "android": {
+      "package": "local.petpaws.mobile",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "server"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-splash-screen",
+      "expo-dev-client",
+      "./plugins/with-pet-paws-widget.cjs",
+      [
+        "expo-widgets",
+        {
+          "groupIdentifier": "group.local.petpaws.mobile",
+          "bundleIdentifier": "local.petpaws.mobile.widget",
+          "widgets": [
+            {
+              "name": "PetPawsMedium",
+              "displayName": "Pet Paws",
+              "ios": { "supportedFamilies": ["systemMedium"] }
+            }
+          ]
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

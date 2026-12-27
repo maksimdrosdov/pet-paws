@@ -1,0 +1,12 @@
+import expoConfig from 'eslint-config-expo/flat.js';
+
+export default [
+  ...expoConfig,
+  {
+    ignores: ['dist/**', '.expo/**', 'node_modules/**'],
+  },
+  {
+    files: ['plugins/**/*.cjs', 'scripts/**/*.cjs'],
+    languageOptions: { globals: { __dirname: 'readonly' } },
+  },
+];
